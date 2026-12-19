@@ -85,10 +85,12 @@ so access is revocable per repo):
 
 ```powershell
 az login
-./scripts/setup-signing.ps1 -AccountName jdspille -ResourceGroup RG0 -ProfileName primary-profile -Repo spilloid/kvm-it
+./scripts/setup-signing.ps1 -AccountName jdspille -ResourceGroup RG0 -ProfileName primary-profile -Repo Spillers-Technology/kvm-it
 ```
 
-It creates `kvm-it-release-signing`, trusts only `repo:spilloid/kvm-it:environment:release`, grants *Artifact Signing
+The federated credential for `kvm-it-release-signing` must match GitHub’s current release subject,
+`repo:Spillers-Technology@72566642/kvm-it@1403398751:environment:release`.
+The setup script grants *Artifact Signing
 Certificate Profile Signer* on the certificate profile only, and creates the `release` environment (restricted to
 `main` and `v*` tags) with `SIGNING_*` variables and the three Azure identifiers. The workflow refuses to run, rather
 than ship unsigned, if any of them is missing. Steps 5 (smoke test) and the release notes stay manual.

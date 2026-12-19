@@ -13,7 +13,7 @@ HDMI capture card, and one app.
 ## Three steps
 
 1. **Get the parts.** An ESP32-S3 board with two USB-C ports (**COM** and **USB**) and a USB HDMI capture card. Details: [get started](docs/getting-started.md).
-2. **Install the app.** Download from [Releases](https://github.com/spilloid/kvm-it/releases): a signed `.msi`/`.zip` for **Windows 11**, a `.dmg` for **macOS** (choose `arm64` for Apple silicon or `x86_64` for Intel), an
+2. **Install the app.** Download from [Releases](https://github.com/Spillers-Technology/kvm-it/releases): a signed `.msi`/`.zip` for **Windows 11**, a `.dmg` for **macOS** (choose `arm64` for Apple silicon or `x86_64` for Intel), an
    `.AppImage` for **Linux**. Double-click or `chmod +x`. That is the whole "dev environment": **no Rust, no Docker, no drivers, no DLLs to hunt down.**
 3. **Plug in.** Open **Tools**, choose **Devices**, then **Flash adapter…**. The app includes the firmware. Click **Connect** to pair and drive.
 
@@ -46,7 +46,7 @@ Your keyboard/mouse ──► kvm-it ──► Bluetooth LE ──► ESP32-S3 �
 The command line also supports discovery, input, workflows and flashing.
 `kvmit scan | status | type "text" | key ctrl alt delete | run script.toml [--dry-run] | import payload.txt | flash`.
 
-**[Full walkthrough on the docs site](https://spilloid.github.io/kvm-it/)** or [docs/getting-started.md](docs/getting-started.md).
+**[Full walkthrough on the docs site](https://spillerstech.us/kvm-it/)** or [docs/getting-started.md](docs/getting-started.md).
 Provisioning laptops: [docs/provisioning.md](docs/provisioning.md), and the app's workflow panel section by section:
 [docs/workflow-panel.md](docs/workflow-panel.md). Read
 the [hardware guide](docs/hardware.md) once: which USB-C port goes where, what the LED and BOOT button mean.
@@ -141,7 +141,7 @@ Read [docs/security.md](docs/security.md) before using it for anything you care 
 | `firmware/` | ESP-IDF project (ESP32-S3, TinyUSB HID, NimBLE) |
 | `protocol/` | [Wire protocol v1](protocol/SPEC.md) and generated golden vectors |
 | `desktop/` | Rust workspace: `kvmit` app (CLI + GUI) and its library crates |
-| `docs/` | The [docs site](https://spilloid.github.io/kvm-it/) source: UX and scripting, platform parity, architecture, hardware, security, roadmap, review log |
+| `docs/` | The [docs site](https://spillerstech.us/kvm-it/) source: UX and scripting, platform parity, architecture, hardware, security, roadmap, review log |
 | `scripts/` | Containerised build, test and flash helpers |
 
 ## License

@@ -1,6 +1,6 @@
 # Building kvm-it from source
 
-**You do not need any of this to use kvm-it.** The [releases](https://github.com/spilloid/kvm-it/releases) are a signed MSI/zip for
+**You do not need any of this to use kvm-it.** The [releases](https://github.com/Spillers-Technology/kvm-it/releases) are a signed MSI/zip for
 Windows and an AppImage for Linux: install, run, done. This page is for people who want to hack on it.
 
 ## What you need
@@ -9,7 +9,7 @@ Windows and an AppImage for Linux: install, run, done. This page is for people w
 pinned containers.
 
 ```bash
-git clone https://github.com/spilloid/kvm-it && cd kvm-it
+git clone https://github.com/Spillers-Technology/kvm-it && cd kvm-it
 
 scripts/rs.sh test       # desktop tests
 scripts/rs.sh clippy     # lints
@@ -44,7 +44,7 @@ own server) by `scripts/build-ipxe-image.sh` (needs dosfstools, mtools and sfdis
 |---|---|
 | `desktop/` | Rust workspace: `kvmit` (CLI + GUI) and its crates (BLE, HID, video, script engine, flasher) |
 | `firmware/` | ESP-IDF project: ESP32-S3, TinyUSB HID, NimBLE |
-| `protocol/` | [Wire protocol v1](https://github.com/spilloid/kvm-it/blob/main/protocol/SPEC.md) and the golden vectors both sides test against |
+| `protocol/` | [Wire protocol v1](https://github.com/Spillers-Technology/kvm-it/blob/main/protocol/SPEC.md) and the golden vectors both sides test against |
 | `tools/screenshots/` | The harness that takes the pictures on this site, against a synthetic demo target |
 | `scripts/`, `installer/` | Containerised builds, release packaging, the MSI and AppImage recipes |
 

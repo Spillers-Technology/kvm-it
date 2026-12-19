@@ -3,7 +3,7 @@ layout: null
 title: kvm-it
 ---
 {%- assign r = site.data.release -%}
-{%- assign releases = "https://github.com/spilloid/kvm-it/releases" -%}
+{%- assign releases = "https://github.com/Spillers-Technology/kvm-it/releases" -%}
 {%- assign release_url = r.url | default: releases -%}
 {%- assign parts = r.version | default: "0.0.0" | split: "." -%}
 {%- assign major = parts[0] | plus: 0 -%}
@@ -34,7 +34,7 @@ title: kvm-it
 <header class="site-header">
   <nav class="wrap navigation" aria-label="Main navigation">
     <a class="brand" href="{{ '/' | relative_url }}" aria-label="kvm-it home"><img src="{{ '/assets/logo.png' | relative_url }}" width="36" height="36" alt="">kvm-it<span class="brand-dot">.</span></a>
-    <div class="nav-links"><a href="#how-it-connects">How it works</a><a href="{{ '/getting-started.html' | relative_url }}">Guide</a><a class="nav-source" href="https://github.com/spilloid/kvm-it">GitHub &#8599;</a><a class="button small" href="#download">Get kvm-it</a></div>
+    <div class="nav-links"><a href="#how-it-connects">How it works</a><a href="{{ '/getting-started.html' | relative_url }}">Guide</a><a class="nav-source" href="https://github.com/Spillers-Technology/kvm-it">GitHub &#8599;</a><a class="button small" href="#download">Get kvm-it</a></div>
   </nav>
 </header>
 <main id="main">
@@ -101,15 +101,15 @@ title: kvm-it
   <div><p class="eyebrow">A FEW GOOD QUESTIONS</p><h2>Before you<br> plug it in.</h2><p>For the precise limits, start with the <a href="{{ '/platform-parity.html' | relative_url }}">platform matrix</a> and <a href="{{ '/security.html' | relative_url }}">security model</a>.</p></div>
   <div class="faq">
     <details><summary>Is this an IP-KVM?</summary><p>It is a desktop KVM for nearby machines. The controller reaches the adapter over Bluetooth LE; the target&rsquo;s picture comes through an HDMI capture card. It does not provide control over the internet.</p></details>
-    <details><summary>How many adapters can I use?</summary><p>0.6 adds separate console tabs and prevents two live consoles from claiming the same adapter or capture card. We haven&rsquo;t established a simultaneous-adapter limit. Your Bluetooth controller, USB bandwidth and capture devices matter.</p><p>Windows pairing repair and GUI use with multiple physical adapters are maintainer-confirmed. Exact counts and failure-case input handoffs weren&rsquo;t reported. <a href="https://github.com/spilloid/kvm-it#verification">See the evidence table</a>.</p></details>
+    <details><summary>How many adapters can I use?</summary><p>0.6 adds separate console tabs and prevents two live consoles from claiming the same adapter or capture card. We haven&rsquo;t established a simultaneous-adapter limit. Your Bluetooth controller, USB bandwidth and capture devices matter.</p><p>Windows pairing repair and GUI use with multiple physical adapters are maintainer-confirmed. Exact counts and failure-case input handoffs weren&rsquo;t reported. <a href="https://github.com/Spillers-Technology/kvm-it#verification">See the evidence table</a>.</p></details>
     <details><summary>Can I use it without a capture card?</summary><p>Yes, for control: the adapter still presents a USB keyboard and mouse to the target. Without a capture card there is no live picture, and screen-aware workflows need video.</p></details>
     <details><summary>What if pairing or flashing fails?</summary><p>On Windows or Linux, open Tools, select Devices and choose Repair pairing when offered. Press BOOT briefly when asked. macOS requires forgetting the device in System Settings. For flashing, use COM, keep native USB off the controller computer, and follow the dialog&rsquo;s retry or BOOT recovery steps. <a href="{{ '/getting-started.html' | relative_url }}">Follow the guide</a>.</p></details>
     <details><summary>What happens to passwords and held keys?</summary><p>Secret fields are masked and their contents aren&rsquo;t logged or saved. Release captured input with Ctrl+Alt+Esc (Ctrl+Option+Esc on a Mac). Disconnect and keepalive expiry are designed to release held input; evidence and remaining hardware checks are documented in the <a href="{{ '/security.html' | relative_url }}">security model</a>.</p></details>
     <details><summary>Can it boot a machine from the network?</summary><p>The adapter has an optional read-only iPXE boot drive, off by default. It is UEFI-only. Secure Boot support depends on the target trusting Microsoft&rsquo;s third-party UEFI CA; this path has VM coverage, not a real-PC verification pass. <a href="{{ '/getting-started.html#6-boot-a-machine-from-the-network-new-in-040' | relative_url }}">Read the boot-drive limits</a>.</p></details>
   </div>
 </section>
-<section class="open-section"><div class="wrap"><p class="eyebrow">BUILT IN THE OPEN</p><h2>A tool that types into your machines<br> should show its workings.</h2><div class="open-links"><a href="https://github.com/spilloid/kvm-it">Source code <span>App + firmware &middot; MIT &#8599;</span></a><a href="{{ '/dev-process.html' | relative_url }}">Review log <span>Findings and decisions &rarr;</span></a><a href="{{ '/protocol.html' | relative_url }}">Wire protocol <span>The spec and test vectors &rarr;</span></a></div></div></section>
+<section class="open-section"><div class="wrap"><p class="eyebrow">BUILT IN THE OPEN</p><h2>A tool that types into your machines<br> should show its workings.</h2><div class="open-links"><a href="https://github.com/Spillers-Technology/kvm-it">Source code <span>App + firmware &middot; MIT &#8599;</span></a><a href="{{ '/dev-process.html' | relative_url }}">Review log <span>Findings and decisions &rarr;</span></a><a href="{{ '/protocol.html' | relative_url }}">Wire protocol <span>The spec and test vectors &rarr;</span></a></div></div></section>
 </main>
-<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.png' | relative_url }}" width="30" height="30" alt="">kvm-it<span class="brand-dot">.</span></a><p>For the next machine on your bench.</p><nav aria-label="Footer navigation"><a href="{{ '/getting-started.html' | relative_url }}">Get started</a><a href="{{ '/hardware.html' | relative_url }}">Hardware</a><a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a><a href="https://github.com/spilloid/kvm-it/issues">Report an issue</a></nav></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.png' | relative_url }}" width="30" height="30" alt="">kvm-it<span class="brand-dot">.</span></a><p><a href="https://spillerstech.us/#products">Spillers Technology</a></p><nav aria-label="Footer navigation"><a href="{{ '/getting-started.html' | relative_url }}">Get started</a><a href="{{ '/hardware.html' | relative_url }}">Hardware</a><a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a><a href="https://github.com/Spillers-Technology/kvm-it/issues">Report an issue</a></nav></div></footer>
 </body>
 </html>

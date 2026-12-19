@@ -14,7 +14,7 @@ Three things to do: **get the parts, install the app, plug in.** No toolchains, 
 
 ## 2. The app
 
-**Windows 11:** download `kvmit-vX.Y.Z-windows-x64.msi` from the [download page](index.html#download) (or the [Releases page](https://github.com/spilloid/kvm-it/releases)) and
+**Windows 11:** download `kvmit-vX.Y.Z-windows-x64.msi` from the [download page](index.html#download) (or the [Releases page](https://github.com/Spillers-Technology/kvm-it/releases)) and
 double-click it. That adds **kvm-it** to your Start menu. Prefer no installer? Grab the `.zip`, unzip it anywhere, and run
 `kvmit-gui.exe`. It is one self-contained program that uses only what Windows already has.
 

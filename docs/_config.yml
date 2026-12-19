@@ -1,3 +1,5 @@
+url: https://spillerstech.us
+baseurl: /kvm-it
 title: kvm-it
 description: A desktop KVM for provisioning headless machines, built from a USB HDMI capture card and an ESP32-S3.
 theme: jekyll-theme-cayman
@@ -13,4 +15,4 @@ titles_from_headings:
   strip_title: true
   collection: false
 github:
-  repository_url: https://github.com/spilloid/kvm-it
+  repository_url: https://github.com/Spillers-Technology/kvm-it

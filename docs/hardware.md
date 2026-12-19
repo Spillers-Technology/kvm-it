@@ -65,7 +65,7 @@ Requirements: `podman` (or set `CONTAINER_RUNTIME=docker`). Nothing else is inst
 toolchain is the pinned image `docker.io/espressif/idf:v5.5` (override with `IDF_IMAGE`).
 
 ```bash
-git clone https://github.com/spilloid/kvm-it && cd kvm-it
+git clone https://github.com/Spillers-Technology/kvm-it && cd kvm-it
 scripts/fw.sh test      # host unit tests (no hardware needed)
 scripts/fw.sh build     # first build downloads esp_tinyusb from the ESP component registry
 ```
@@ -134,7 +134,7 @@ numbers BIOS/UEFI expects). It holds an EFI system partition with the iPXE proje
 - **Secure Boot can stay on** where the firmware trusts Microsoft's third-party UEFI CA: the shim and iPXE are signed (run in a virtual machine with the stock Microsoft keys; not yet on a real PC, and some locked-down PCs turn that CA off). With it on, iPXE refuses unsigned kernels and images.
 - **Linux host:** with the drive on, it shows up as a write-protected `/dev/sdX`; `sha256sum` of the whole disk equals `firmware/ipxe/ipxe.img`.
 - Serial log lines (`usb_msc`, `usb_hid`) say whether the drive is on, when the target configures the device, and when it first reads the drive.
-- Provenance, licence and how to rebuild the image: [`firmware/ipxe/README.md`](https://github.com/spilloid/kvm-it/blob/main/firmware/ipxe/README.md).
+- Provenance, licence and how to rebuild the image: [`firmware/ipxe/README.md`](https://github.com/Spillers-Technology/kvm-it/blob/main/firmware/ipxe/README.md).
 
 ## Verification checklist — please report back
 
